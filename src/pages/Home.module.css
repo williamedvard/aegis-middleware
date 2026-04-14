@@ -1,0 +1,107 @@
+/** HOME */
+.Home {
+	max-width: calc(var(--sds-window-width-max) * 0.75);
+	margin: 0 auto;
+}
+
+.Home :global(.Card) {
+	margin-bottom: 2rem;
+}
+
+.Hero {
+	margin: 4rem auto 2rem;
+	max-width: 760px;
+	text-align: center;
+}
+
+.Kicker {
+	margin: 0 0 0.75rem;
+	text-transform: uppercase;
+	letter-spacing: 0.16em;
+	font-size: 0.78rem;
+	color: var(--sds-clr-green-09);
+	font-weight: 700;
+}
+
+.Hero h1 {
+	font-weight: 700;
+	line-height: 1.05;
+	margin: 0;
+	font-size: clamp(2.2rem, 5vw, 4.5rem);
+}
+
+.Hero p {
+	max-width: 640px;
+	margin: 1.25rem auto 0;
+	font-size: 1.05rem;
+	line-height: 1.7;
+}
+
+.HeroActions {
+	display: flex;
+	gap: 1rem;
+	justify-content: center;
+	margin-top: 1.75rem;
+	flex-wrap: wrap;
+}
+
+.Home h2 {
+	display: flex;
+	align-items: center;
+}
+
+.Home h2 svg {
+	color: var(--sds-clr-gray-08);
+	display: inline-block;
+	width: 30px;
+	height: 30px;
+	margin-right: 0.4rem;
+}
+
+.Home ul,
+.Home ol {
+	padding-left: 1.2rem;
+	line-height: 1.7;
+}
+
+.Home ul li + li,
+.Home ol li + li {
+	margin-top: 0.5rem;
+}
+
+.Home nav {
+	display: flex;
+	flex-direction: row;
+	gap: 2rem;
+	text-align: center;
+}
+
+.Home nav svg {
+	display: block;
+	width: 30px;
+	height: 30px;
+	background: var(--sds-clr-lilac-06);
+	border-radius: 50%;
+	margin: 0 auto 1rem;
+	padding: 5px;
+}
+
+@media (max-width: 720px) {
+	.Hero {
+		margin-top: 2rem;
+	}
+
+	.HeroActions {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.HeroActions a {
+		width: 100%;
+	}
+
+	.HeroActions :global(.Button) {
+		width: 100%;
+		justify-content: center;
+	}
+}
